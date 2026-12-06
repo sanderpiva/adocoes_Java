@@ -113,15 +113,15 @@ Ao registrar uma adoção, o animal correspondente é marcado como indisponível
 - Os dados do arquivo SQL são fictícios e podem ser substituídos conforme necessário.
 - O campo `status` existente em `adocoes` não é usado pela lógica atual de cancelamento; a operação atual remove o registro e altera a disponibilidade do animal.
 
-## 📸 Preview do Sistema Fotos do sistema em operação
+## 📸 Fotos do sistema em operação
 
-<img width="810" height="438" alt="1" src="img/1.jpg" />
+<img width="816" height="438" alt="1" src="img/1.jpg" />
 
-<img width="809" height="436" alt="2" src="img/2.jpg" />
+<img width="816" height="438" alt="2" src="img/2.jpg" />
 
-<img width="816" height="434" alt="3" src="img/3.jpg" />
+<img width="816" height="438" alt="3" src="img/3.jpg" />
 
-<img width="811" height="475" alt="4" src="img/4.jpg" />
+<img width="816" height="438" alt="4" src="img/4.jpg" />
 
 ## Autor
 Sander Gustavo Piva
